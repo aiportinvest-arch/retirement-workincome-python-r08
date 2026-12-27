@@ -1,0 +1,18 @@
+후보: Computer Hardware Engineers / Computer and Information Systems Managers / Electronics Engineers, Except Computer
+기술 35개, 차이 있는 기술 31개
+  후보 3곳에서 차이: 15개
+  후보 2곳에서 차이: 9개
+  후보 1곳에서 차이: 7개
+(곳 수, 합) 정렬: ['Repairing', 'Equipment Maintenance', 'Management of Material Resources', 'Speaking']
+합만으로 정렬:    ['Repairing', 'Equipment Maintenance', 'Management of Material Resources', 'Speaking']
+상위 12개 가운데 겹치는 것 10개, 합만 정렬에만 있는 것 ['Management of Financial Resources', 'Science']
+1위 Repairing: 지금 1.12, 후보 [2.12, 1.5, 2.75], 합 3.01
+O*NET 직업 923개 가운데 기술 값이 없는 직업 13개
+지금 직업이 그중 하나면 차이 있는 기술 35개, 두 곳 이상 35개
+  Repairing: 후보 평균 중요도 2.12, 차이 합 3.01
+  Equipment Maintenance: 후보 평균 중요도 2.13, 차이 합 2.63
+  Management of Material Resources: 후보 평균 중요도 2.46, 차이 합 2.52
+  Speaking: 후보 평균 중요도 3.88, 차이 합 2.28
+차이가 0.0 보다 큰 곳이 두 곳 이상인 기술 24개
+차이가 0.25 보다 큰 곳이 두 곳 이상인 기술 14개
+차이가 0.5 보다 큰 곳이 두 곳 이상인 기술 5개

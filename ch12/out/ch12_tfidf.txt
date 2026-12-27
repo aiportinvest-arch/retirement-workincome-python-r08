@@ -1,0 +1,4 @@
+TF-IDF: 검사원 0.197, 회계원 0.000
+  검사원과의 몫: software 0.059, test 0.058, write 0.041, users 0.039
+IDF 없이: 검사원 0.594, 회계원 0.000
+  검사원과의 몫: software 0.179, test 0.174, write 0.123, users 0.117

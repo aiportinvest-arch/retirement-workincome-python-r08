@@ -1,0 +1,16 @@
+화면 53개: O8 I8 T6 S6 M8 N6 V7 E4
+파일이 빠진 화면: 없음
+  occ_ilo: 20개 화면
+  occ_onet: 15개 화면
+  kosis_kr: 6개 화면
+  occ_obs: 4개 화면
+  onet_skills: 4개 화면
+  fos_us: 2개 화면
+  keis_occ: 2개 화면
+  enoe_fos: 1개 화면
+  lac_ilo: 1개 화면
+  wi_tests: 1개 화면
+자료 파일을 하나도 읽지 않는 화면: 16 개
+E04 원천 19개, 연결됨 12개(63%)
+ILO 점수 파일을 읽는데 E04 첫 줄에 없는 화면: E02 E04 V01 V04
+E04 첫 줄에 있는데 그 파일을 읽지 않는 화면: 없음

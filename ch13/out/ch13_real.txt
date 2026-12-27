@@ -1,0 +1,7 @@
+처음 목표: Electrical and Electronic Engineering Technologists and Technicians
+  문턱 0.15: Electronics Engineers, Except Computer 경유
+  문턱 0.23: Electronics Engineers, Except Computer 경유
+  문턱 0.24: 없음
+문턱 0.15: 1단계 19, 2단계 62, 못 닿음 841, 엔진과 다름 0
+문턱 0.25: 1단계 1, 2단계 0, 못 닿음 921, 엔진과 다름 0
+연결 27,690개 중 되돌아오는 연결이 있는 것 63%
