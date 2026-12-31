@@ -1,4 +1,4 @@
-"""16장 (b): 멕시코 판 S01 이 읽는 전공 x 직업 표를 요약한다."""
+"""16장 (c): 멕시코 판 S01 이 읽는 전공 x 직업 표를 요약한다."""
 import json, os, statistics, sys
 from pathlib import Path
 if not os.environ.get("AIPORT_ROOT"):
